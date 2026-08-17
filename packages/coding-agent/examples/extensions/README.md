@@ -79,6 +79,9 @@ cp permission-gate.ts ~/.pi/agent/extensions/
 | `interactive-shell.ts` | Run interactive commands (vim, htop) with full terminal via `user_bash` hook |
 | `inline-bash.ts` | Expands `!{command}` patterns in prompts via `input` event transformation |
 | `input-transform-streaming.ts` | Skips expensive input preprocessing for mid-stream steering via `streamingBehavior` |
+| `prompt-url-widget.ts` | Shows PR, issue, and advisory metadata above prompts used by GitHub workflow prompts |
+| `redraws.ts` | Adds `/tui` to display TUI full redraw count |
+| `tps.ts` | Shows token throughput and usage after each agent turn |
 
 ### Git Integration
 
@@ -122,6 +125,7 @@ cp permission-gate.ts ~/.pi/agent/extensions/
 |-----------|-------------|
 | `session-name.ts` | Name sessions for the session selector via `setSessionName` |
 | `bookmark.ts` | Bookmark entries with labels for `/tree` navigation via `setLabel` |
+| `import-repro.ts` | Adds `/ir` to import shared CI issue-analysis sessions from gists, pi.dev URLs, issue URLs, or local exports |
 
 ### Custom Providers
 
